@@ -8,3 +8,4 @@ Statistics and Data Science
 |2|Exit from MySQL Server|exit|
 |3|Show all databases|show databases;|
 |4|Create a database|create database db_name;|
+|5|Drop a database|drop database db_name / drop database if exists db_name|
