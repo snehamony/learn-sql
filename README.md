@@ -1,5 +1,5 @@
 # Notes on SQL by Sneha Mony
-Jahangirnagar University
+Jahangirnagar University \
 Statistics and Data Science
 
 | SL | Topic | Command |
