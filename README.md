@@ -1,24 +1,10 @@
 # Notes on SQL by Sneha Mony
-## Jahangirnagar University
-### Statistics and Data Science
+Jahangirnagar University
+Statistics and Data Science
 
-## How to start MySQL server?
-```code
-mysql -u root -p
-Password: admin
-```
-
-## How to exit from MySQL server?
-```code
-exit
-```
-
-## How to show all databases?
-```code
-show databases;
-```
-
-## How to create a database?
-```code
-create database db_name;
-```
+| SL | Topic | Command |
+|----|-------|---------|
+|1|Start MySQL Server|mysql -u root -p|
+|2|Exit from MySQL Server|exit|
+|3|Show all databases|show databases;|
+|4|Create a database|create database db_name;|
